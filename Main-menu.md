@@ -1,0 +1,2 @@
+Welcome to the Golden-Calf wiki!
+We're truth and lies can be seperaed and cash can be made as we combine our skills information and talents to generate a profit , with a vision of building a team pasionate about overcoming todays society and confident in our skills and knowledge to generate a income that will support us forever and our generations to come , I ask God to bless this movement and give us wisdom as we proceed further with this new money Agenda
